@@ -1,0 +1,223 @@
+/* Dreamy storybook layer: sky, cream clouds, goldfish orange.
+   Loaded last. Does not restyle the reader's dark or sepia themes. */
+@import url("https://fonts.googleapis.com/css2?family=Gowun+Dodum&display=swap");
+
+:root{
+  --sky:#4a7cc0;
+  --sky-ink:#2f5c96;
+  --sky-soft:#7fb3d5;
+  --wash:#e8f1f8;
+  --cream:#fbf8f1;
+  --orange:#f07c3a;
+  --lilac:#b9a7d9;
+  --mint:#9fd6c2;
+  --pink:#f3c9c4;
+  --ink:#23324a;
+  --muted:#5c6b80;
+}
+
+html{background:#e8f1f8}
+body{
+  background-color:#fbf8f1 !important;
+  background-image:
+    radial-gradient(ellipse 78px 36px at 28px 18px,#fff 0 58%,transparent 60%),
+    radial-gradient(ellipse 52px 26px at 86px 30px,#fff 0 58%,transparent 60%),
+    radial-gradient(ellipse 96px 42px at calc(100% - 18px) 12px,#fff 0 58%,transparent 60%),
+    radial-gradient(ellipse 64px 30px at calc(100% - 88px) 34px,#fff 0 58%,transparent 60%),
+    radial-gradient(ellipse 140px 70px at 12% 220px,rgba(255,255,255,.75) 0 58%,transparent 60%),
+    linear-gradient(180deg,#d5eaf6 0,#e8f1f8 160px,#fbf8f1 460px) !important;
+  background-repeat:no-repeat !important;
+  color:#23324a;
+}
+
+.zs-h1,.zs-h2,.k4 h1,.k4 h2,.k4 h3,.ip h1,.ip h2,.big,.jb h1,.jb h2,h2.big{
+  font-family:"Gowun Dodum","Pretendard","Apple SD Gothic Neo",sans-serif;
+}
+
+/* header / nav */
+.zn,.zn-menu,.zn-sub{
+  background:#fbf8f1 !important;
+  color:#23324a !important;
+  border-color:#d5e6f4 !important;
+  box-shadow:0 8px 22px rgba(74,124,192,.08);
+}
+.zn{border-bottom:1px solid #d5e6f4 !important}
+.zn .zn-logo{color:#2f5c96 !important}
+.zn .zn-logo::after{
+  content:"";
+  display:inline-block;
+  width:22px;height:14px;
+  margin-left:8px;
+  vertical-align:-1px;
+  background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 36'><ellipse cx='26' cy='18' rx='16' ry='10' fill='%23f07c3a'/><path d='M40 18l18-10-2 10 2 10z' fill='%23f07c3a'/><circle cx='16' cy='16' r='1.7' fill='%2323324a'/></svg>") center/contain no-repeat;
+}
+.zn a,.zn-dd,.zn-btn,.zn-menu a,.zn-sub a{color:#23324a !important}
+.zn-menu a:hover,.zn-dd:hover,.zn-menu a[aria-current],.zn-has.open .zn-dd{
+  background:#e8f1f8 !important;
+  color:#2f5c96 !important;
+}
+.zn-sub{
+  border:1px solid #d5e6f4 !important;
+  border-radius:18px !important;
+  box-shadow:0 12px 28px rgba(35,50,74,.1) !important;
+}
+.zn-btn{border:1px solid #7fb3d5 !important;background:#fff !important;border-radius:12px !important;color:#23324a !important}
+@media(max-width:1079px){
+  .zn-menu{background:#fbf8f1 !important;box-shadow:0 14px 28px rgba(35,50,74,.1) !important}
+  .zn-sub{background:#e8f1f8 !important}
+}
+
+header{
+  background:rgba(251,248,241,.94) !important;
+  color:#23324a !important;
+  border-bottom:1px solid #d5e6f4 !important;
+}
+header .logo,header .btn{color:#2f5c96 !important}
+
+/* shared heroes and formerly dark bands */
+.zs-hero,.zs-hero-zopi,.zs-sec.dark,.dark,footer,.footer.dark,.k4 .band,.k4 .hero{
+  color:#23324a !important;
+}
+.zs-hero,.zs-hero-zopi,.zs-sec.dark{
+  background-color:#e8f1f8 !important;
+  background-image:
+    radial-gradient(ellipse 70px 32px at 10% 12px,#fff 58%,transparent 60%),
+    radial-gradient(ellipse 90px 40px at 88% 8px,#fff 58%,transparent 60%) !important;
+}
+.zs-hero::after{
+  background:linear-gradient(90deg,rgba(251,248,241,.94) 0%,rgba(232,241,248,.72) 58%,rgba(232,241,248,.2) 100%) !important;
+}
+.zs-hero-zopi::after{display:none !important}
+.zs-h1,.zs-hero .zs-lead,.zs-sec.dark .zs-lead,.hero.dark,.hero.dark h1,.hero.dark .hook,.hero.dark .facts span,.hero.dark .note{
+  color:#23324a !important;
+}
+.zs-eye,.zs-hero .zs-eye,.hero.dark h1 .s,.lab,.step .k,.card .cat{color:#2f5c96 !important}
+.zs-btn.pri,.btn.gold,.k4 .hero .go,.k4 .apply a,.k4 .band .bt a,.jb a.buy,a.buy,.ip .btn,.ip a.sched-link{
+  background:#f07c3a !important;
+  color:#23324a !important;
+  border-color:#f0b48a !important;
+  border-radius:999px !important;
+  box-shadow:0 8px 18px rgba(240,124,58,.22) !important;
+}
+.zs-btn.ghost,.btn.line,.k4 .band .bt a+a{
+  background:#fff !important;
+  color:#23324a !important;
+  border:1.5px solid #7fb3d5 !important;
+  border-radius:999px !important;
+}
+.zs-ic{background:#e8f1f8 !important;color:#2f5c96 !important;border-radius:16px !important}
+.zs-card,.zs-prof,.card,.st,.org-node,.jb li,.ep,.panel{
+  border-radius:22px !important;
+  box-shadow:0 12px 28px rgba(35,50,74,.08) !important;
+}
+.zs-sec{background-color:#fbf8f1}
+.zs-sec.alt{background-color:#e8f1f8}
+.zs-tag{background:#f3c9c4 !important;color:#23324a !important;border-radius:999px}
+.zs-badge{background:#e8f1f8 !important;color:#2f5c96 !important}
+.zs-badge.free{background:#f07c3a !important;color:#23324a !important}
+
+footer,.footer.dark,footer.dark{
+  background:#fbf8f1 !important;
+  color:#23324a !important;
+}
+footer .logo{color:#2f5c96 !important}
+footer .links,footer .legal,footer .legal a,footer .ko,footer .en{color:#5c6b80 !important}
+footer .rule{background:#7fb3d5 !important}
+
+/* home */
+.k4{background:transparent !important;color:#23324a !important}
+.k4 .hero{
+  background:#d5eaf6 !important;
+  color:#23324a !important;
+}
+.k4 .hero h1,.k4 .hero p,.k4 .hero .sm,.k4 .hero .en,.hero .hv-cap p{color:#23324a !important}
+.k4 .hero h1 b,.hero .hv-cap p b{color:#c4511d !important}
+.k4 .hero .bg{filter:blur(16px) brightness(1.08) saturate(.92) !important}
+.hero .hv-dim{
+  background:linear-gradient(180deg,rgba(232,241,248,.25) 0%,rgba(251,248,241,.45) 46%,rgba(251,248,241,.86) 100%) !important;
+}
+.k4 .quick{background:rgba(255,255,255,.72) !important}
+.k4 .quick i{background:#f3c9c4 !important}
+.k4 .quick a:hover i{background:#f07c3a !important}
+.k4 .hd h2,.k4 h2{color:#23324a !important}
+.k4 .bk.all{background:#e8f1f8 !important;color:#23324a !important}
+.k4 .st .n{color:#c4511d !important}
+.k4 .st .l{background:#e8f1f8 !important;color:#23324a !important}
+.k4 .gray{background:#e8f1f8 !important}
+.k4 .band{background:#d5eaf6 !important;color:#23324a !important}
+.k4 .band h2,.k4 .band p{color:#23324a !important}
+.k4 .band .bt a+a{background:#fff !important;color:#2f5c96 !important;border:1.5px solid #7fb3d5 !important}
+.k4 .more{border-color:#7fb3d5 !important;border-radius:999px}
+
+/* 인생여권 award page */
+.ip{background:#fbf8f1 !important;color:#23324a !important}
+.ip section,.ip .ip-hero{background:#fbf8f1 !important;color:#23324a !important;border-color:#d5e6f4 !important}
+.ip .ip-hero{
+  background:linear-gradient(180deg,#d5eaf6,#fbf8f1) !important;
+}
+.ip h1,.ip h2,.ip p,.ip li,.ip .sub,.ip .note,.ip .sched-what,.ip .card span{color:#23324a !important}
+.ip .eye,.ip .card small,.ip .card b,.ip .sched-when,.ip .sched-vols .d{color:#2f5c96 !important}
+.ip .card,.ip .card.key,#worlds7 li,#w7-poems{
+  background:#fffdf8 !important;
+  color:#23324a !important;
+  border:1px solid #d5e6f4 !important;
+  border-radius:22px !important;
+  box-shadow:0 12px 28px rgba(35,50,74,.08) !important;
+}
+.ip .card.key{background:#f3c9c4 !important}
+.ip .ip-hero img{box-shadow:0 0 0 8px #fff,0 16px 36px rgba(74,124,192,.16) !important}
+#worlds7 li,#worlds7 p,#worlds7 h3,#worlds7 span,#w7-poems,#w7-poems li,#w7-poems span{color:#23324a !important}
+#worlds7 p[style*="b8975a"],#worlds7 span[style*="b8975a"],#w7-poems span{color:#2f5c96 !important}
+
+/* link hub */
+.linkpage,body:has(a.b.free){background-color:#fbf8f1 !important}
+a.b{background:#fff !important;color:#23324a !important;border-radius:28px !important;box-shadow:0 10px 24px rgba(35,50,74,.08) !important}
+a.b .s{color:#5c6b80 !important}
+a.b.free{background:#f3c9c4 !important;color:#23324a !important}
+a.b.line{background:#e8f1f8 !important;color:#23324a !important;border:1.5px solid #7fb3d5 !important}
+
+/* app shell — reader themes below stay intact */
+.top{background:#fbf8f1 !important;color:#23324a !important;border-bottom:1px solid #d5e6f4 !important}
+.top h1,.top .en{color:#2f5c96 !important}
+.shelf-entry{background:#e8f1f8 !important;color:#23324a !important;border-radius:20px !important}
+.shelf-entry span{color:#5c6b80 !important}
+.shelf-entry:active{background:#d5eaf6 !important}
+a.btn:not(.line):not(.text),button.btn:not(.line),.install button,.btn.main,.btn.seal{
+  background:#f07c3a !important;color:#23324a !important;border-color:#f0b48a !important;
+}
+.org-badge.c{background:#e8f1f8 !important;color:#2f5c96 !important}
+.tabbar{background:#fffdf8 !important;border-top-color:#d5e6f4 !important}
+.tabbar a[href="#home"],body:has(#books:target) .tabbar a[href="#books"],body:has(#library:target) .tabbar a[href="#books"],body:has(#apply:target) .tabbar a[href="#apply"],body:has(#lab:target) .tabbar a[href="#lab"],body:has(#about:target) .tabbar a[href="#about"]{
+  box-shadow:inset 0 -2px 0 #f07c3a !important;
+}
+
+/* lab bars, notes, chips */
+.bar,.bar a{background:#fbf8f1 !important;color:#23324a !important}
+.pill,.chip.on,.dbtn.on,.end a.p,.sr button{
+  background:#f07c3a !important;
+  color:#23324a !important;
+  border-color:#f0b48a !important;
+}
+#app > header{background:#fbf8f1 !important;color:#23324a !important;border-bottom:1px solid #d5e6f4}
+#app > header .brand span,#app > header .timer small{color:#2f5c96 !important}
+.closing{background:#e8f1f8 !important;color:#23324a !important}
+.part{background:rgba(251,248,241,.94) !important;color:#23324a !important}
+.org-node.top{background:#d5eaf6 !important;color:#23324a !important;border-color:#7fb3d5 !important}
+.org-node.top .d{color:#2f5c96 !important}
+.org-badge{background:#f07c3a !important;color:#23324a !important}
+.org-badge.h{background:transparent !important;border-color:#7fb3d5 !important;color:#2f5c96 !important}
+.org-group{border-color:#7fb3d5 !important;background:rgba(232,241,248,.45) !important}
+.org-line{background:#7fb3d5 !important}
+
+/* cafe band */
+#cafe-cta{background:#e8f1f8 !important;border-top-color:#d5e6f4 !important}
+#cafe-cta a{background:#f07c3a !important;color:#23324a !important}
+
+/* modals */
+#lb{background:rgba(232,241,248,.94) !important}
+#lc{color:#23324a !important}
+#ln_{background:#fff !important;color:#23324a !important}
+
+/* keep the book reader themes exactly as chosen */
+.reader[data-theme="dark"],.reader[data-theme="sepia"]{color:inherit}
+.reader{box-shadow:none}

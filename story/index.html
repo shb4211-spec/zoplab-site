@@ -4,7 +4,7 @@
 <meta property="og:title" content="내 이야기, 웹소설 한 장면으로 받기"><meta property="og:description" content="무료 · 어느 지역이든 가능 · 이메일로 사연 보내기"><meta property="og:image" content="https://zoplab.co.kr/img/hero_zopi.webp">
 <link rel="icon" href="/favicon.ico">
 <style>
-:root{--ink:#1f2a24;--gd:#b39c6d;--iv:#f3efe6;--mute:#6d726c;--txt:#3b433e;--soft:#d9d5ca;--sans:'Pretendard','Noto Sans KR','Noto Sans CJK KR',sans-serif;--ser:'Noto Serif KR','Noto Serif CJK KR',serif}
+:root{--ink:#1f2a24;--gd:#7fb3d5;--iv:#f3efe6;--mute:#6d726c;--txt:#3b433e;--soft:#d9d5ca;--sans:'Pretendard','Noto Sans KR','Noto Sans CJK KR',sans-serif;--ser:'Noto Serif KR','Noto Serif CJK KR',serif}
 *{box-sizing:border-box}body{margin:0;background:var(--iv);color:var(--txt);font-family:var(--sans);min-height:100vh}
 main{max-width:440px;margin:0 auto;padding:28px 20px 40px}
 .top{font-size:13px;color:var(--mute);letter-spacing:.08em}.top a{color:inherit;text-decoration:none}
@@ -14,7 +14,7 @@ h1{font-family:var(--ser);color:var(--ink);font-size:28px;line-height:1.35;margi
 .tags{text-align:center;margin:6px 0 0}.tags span{display:inline-block;background:#fff;border:1.5px solid var(--gd);color:var(--ink);border-radius:20px;padding:5px 12px;font-size:13px;margin:3px}
 h2{font-family:var(--ser);color:var(--ink);font-size:19px;margin:28px 0 10px}
 ol.qs{background:#fff;border-radius:16px;padding:14px 16px 14px 36px;line-height:1.9;font-size:15px;margin:0}
-.btn{display:block;width:100%;border:0;border-radius:14px;padding:16px;font:600 16px var(--sans);background:var(--ink);color:#fff;margin-top:14px;cursor:pointer;text-align:center;text-decoration:none}
+.btn{display:block;width:100%;border:0;border-radius:14px;padding:16px;font:600 16px var(--sans);background:#f07c3a;color:#23324a;margin-top:14px;cursor:pointer;text-align:center;text-decoration:none}
 .ghost{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
 .mail{text-align:center;font-size:15px;color:var(--ink);margin-top:12px;font-weight:600}
 #ok{text-align:center;color:var(--gd);font-size:14px;font-weight:600;min-height:20px;margin-top:8px}
@@ -41,4 +41,4 @@ function done(){document.getElementById('ok').textContent='복사됐어요! '+A;
 function fb(){var t=document.createElement('textarea');t.value=A;t.setAttribute('readonly','');t.style.position='fixed';t.style.opacity='0';document.body.appendChild(t);t.select();try{document.execCommand('copy');done();}catch(e){document.getElementById('ok').textContent='복사가 안 되면 위 주소를 길게 눌러 복사해 주세요';}document.body.removeChild(t);}
 document.getElementById('copy').onclick=function(){if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(A).then(done,fb);}else fb();};
 </script>
-</body></html>
+<link rel="stylesheet" href="/assets/dream.css"></body></html>

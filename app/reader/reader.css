@@ -8,8 +8,8 @@
   margin: 0 0 18px;
   padding: 14px 16px;
   border-radius: 16px;
-  background: var(--ink);
-  color: #f3efe6;
+  background: #e8f1f8;
+  color: #23324a;
   text-decoration: none;
 }
 .shelf-entry b {
@@ -19,9 +19,9 @@
 .shelf-entry span {
   margin-top: 3px;
   font-size: 13px;
-  color: #d9cbae;
+  color: #5c6b80;
 }
-.shelf-entry:active { background: #2a3830; }
+.shelf-entry:active { background: #d5eaf6; }
 
 .preview-link {
   display: block;
@@ -104,15 +104,15 @@ body.reading {
 }
 
 .reader {
-  --r-bg: #f7f4ee;
-  --r-ink: #1f2a24;
-  --r-text: #24302a;
-  --r-muted: #5e675f;
-  --r-line: #e2dccd;
-  --r-heading: #8a7442;
-  --r-mark: rgba(179, 156, 109, .34);
-  --r-btn: #1f2a24;
-  --r-btn-text: #f3efe6;
+  --r-bg: #fbf8f1;
+  --r-ink: #23324a;
+  --r-text: #23324a;
+  --r-muted: #5c6b80;
+  --r-line: #d5e6f4;
+  --r-heading: #2f5c96;
+  --r-mark: rgba(240, 124, 58, .28);
+  --r-btn: #f07c3a;
+  --r-btn-text: #23324a;
   --r-track: rgba(31, 42, 36, .1);
   --read-size: 19px;
   position: fixed;
@@ -342,5 +342,5 @@ body.reading {
   display: block;
   height: 100%;
   width: 0;
-  background: #b39c6d;
+  background: #f07c3a;
 }

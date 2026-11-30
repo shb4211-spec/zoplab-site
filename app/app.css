@@ -1,11 +1,11 @@
 :root {
-  --ink: #1f2a24;
-  --navy: #25313a;
-  --gold: #b39c6d;
-  --gold-ink: #8a7442;
-  --paper: #f3efe6;
+  --ink: #23324a;
+  --navy: #2f5c96;
+  --gold: #f07c3a;
+  --gold-ink: #2f5c96;
+  --paper: #fbf8f1;
   --card: #faf8f2;
-  --line: #e2dccd;
+  --line: #d5e6f4;
   --text: #26302a;
   --mute: #5c655f;
   --soft: #6d726c;
@@ -46,9 +46,9 @@ a:focus-visible, button:focus-visible {
   height: var(--header);
   padding: 0 16px;
   padding-top: env(safe-area-inset-top);
-  background: var(--ink);
-  color: #f3efe6;
-  border-bottom: 1px solid rgba(179, 156, 109, .45);
+  background: #fbf8f1;
+  color: #23324a;
+  border-bottom: 1px solid #d5e6f4;
 }
 .top img {
   width: 36px;
@@ -211,8 +211,8 @@ h2 {
   padding: 0 16px;
   border-radius: 999px;
   border: 1px solid var(--ink);
-  background: var(--ink);
-  color: #f3efe6;
+  background: #fbf8f1;
+  color: #23324a;
   font: inherit;
   font-size: 14px;
   font-weight: 700;
@@ -294,10 +294,11 @@ h2 {
   min-height: 48px;
   padding: 0 16px;
   border-radius: 999px;
-  background: var(--ink);
-  color: #f3efe6;
+  background: #f07c3a;
+  color: #23324a;
   text-decoration: none;
   font-weight: 700;
+  box-shadow: 0 8px 16px rgba(240,124,58,.22);
   font-size: 15px;
   text-align: center;
 }

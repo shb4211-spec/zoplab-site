@@ -24,7 +24,7 @@
   var THEME_KEY = 'zoplab-read-theme';
   var RATE_KEY = 'zoplab-read-rate';
   var THEME_LABEL = { light: '밝게', sepia: '세피아', dark: '어둡게' };
-  var THEME_COLOR = { light: '#f7f4ee', sepia: '#f4ead6', dark: '#1c221e' };
+  var THEME_COLOR = { light: '#fbf8f1', sepia: '#f4ead6', dark: '#1c221e' };
   var RATES = [0.8, 1, 1.2, 1.5];
   /* Short pieces stay under Safari's roughly 15 second speech cutoff. */
   var CHUNK = 42;
