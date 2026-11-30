@@ -1,10 +1,10 @@
 @font-face{font-family:Gaegu;src:url(fonts/Gaegu-Bold.ttf);font-weight:700}
-:root{--ol:#1f2a24;--iv:#f3efe6;--gd:#b39c6d;--gd2:#8a7442;--olv:#4a5c50;--red:#b6533a;--card:#fffdf8}
+:root{--ol:#23324a;--iv:#fbf8f1;--gd:#2f5c96;--gd2:#2f5c96;--olv:#3d7a9a;--red:#c4511d;--card:#fffdf8}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
-html,body{margin:0;height:100%;background:#d9d3c4}
+html,body{margin:0;height:100%;background:#e8f1f8}
 body{font-family:-apple-system,"Apple SD Gothic Neo","Noto Sans KR","Noto Sans CJK KR","Nanum Gothic",sans-serif;color:var(--ol)}
 #app{max-width:430px;height:100dvh;margin:0 auto;background:var(--iv);display:flex;flex-direction:column;overflow:hidden;position:relative}
-header{display:flex;align-items:center;justify-content:space-between;padding:10px 14px;background:var(--ol);color:var(--iv);min-height:48px}
+header{display:flex;align-items:center;justify-content:space-between;padding:10px 14px;background:#fbf8f1;color:#23324a;min-height:48px;border-bottom:1px solid #d5e6f4}
 .brand{font-family:Gaegu,sans-serif;font-size:20px;letter-spacing:1px}.brand span{font-family:inherit;font-size:14px;color:var(--gd);margin-left:6px}
 .timer{text-align:right;line-height:1}.timer small{display:block;font-size:10px;color:var(--gd)}.timer b{font-size:22px;font-variant-numeric:tabular-nums}
 .timer.low b{color:#ffcf8a}
@@ -21,7 +21,7 @@ h1{font-family:Gaegu,sans-serif;font-size:44px;margin:2px 0 8px;line-height:1}
 .notice{font-size:13px;line-height:1.5;color:#3d463f;padding-left:18px;margin:8px 0 14px}
 .btn{font:inherit;font-weight:700;border:2.5px solid var(--ol);border-radius:14px;padding:14px;width:100%;background:var(--card);color:var(--ol);font-size:17px;box-shadow:0 3px 0 var(--ol);cursor:pointer}
 .btn:active{transform:translateY(2px);box-shadow:0 1px 0 var(--ol)}
-.btn.main{background:var(--olv);color:#fff}
+.btn.main{background:#f07c3a;color:#23324a}
 .btn.obj{background:var(--red);color:#fff;font-family:Gaegu,sans-serif;font-size:24px;padding:10px}
 .btn.ok{font-family:Gaegu,sans-serif;font-size:24px;padding:10px}
 .btn.retry{background:var(--gd);color:var(--ol)}
@@ -31,7 +31,7 @@ h1{font-family:Gaegu,sans-serif;font-size:44px;margin:2px 0 8px;line-height:1}
 .char{position:absolute;bottom:-6px;height:84%;transition:opacity .2s,transform .2s}
 .char.z{left:2%}.char.t{right:0;height:90%}
 .char.dim{opacity:.55;transform:scale(.97)}
-.part{position:absolute;left:10px;top:8px;background:rgba(31,42,36,.85);color:var(--iv);font-size:12px;padding:4px 9px;border-radius:20px;z-index:3}
+.part{position:absolute;left:10px;top:8px;background:rgba(251,248,241,.94);color:#23324a;font-size:12px;padding:4px 9px;border-radius:20px;z-index:3}
 .prop{position:absolute;left:50%;top:34px;transform:translateX(-50%);width:120px;background:var(--card);border:2.5px solid var(--ol);border-radius:12px;padding:4px;z-index:3;box-shadow:0 3px 0 var(--ol)}
 .prop:empty{display:none}.prop svg{display:block;width:100%;height:auto}
 /* panel */
@@ -50,7 +50,7 @@ h1{font-family:Gaegu,sans-serif;font-size:44px;margin:2px 0 8px;line-height:1}
 .src a{color:var(--olv)}
 .check{display:flex;flex-wrap:wrap;gap:6px}
 .chip{font:inherit;font-size:14px;border:2px solid var(--ol);border-radius:10px;background:var(--card);padding:7px 10px;cursor:pointer}
-.chip.on{background:var(--olv);color:#fff}.chip.on::before{content:"✓ "}
+.chip.on{background:#f07c3a;color:#23324a}.chip.on::before{content:"✓ "}
 .chip.empty{border-style:dashed;color:#999;background:transparent;cursor:default}
 .hint{width:100%;font-size:12px;color:#5f675f}
 .prog{font-size:12px;color:var(--gd2);font-weight:700}
@@ -65,7 +65,7 @@ h1{font-family:Gaegu,sans-serif;font-size:44px;margin:2px 0 8px;line-height:1}
 .fb.good h3{color:var(--olv)}.fb.fix h3{color:var(--red)}
 .fb details{margin:6px 0;font-size:14px}.fb details summary{cursor:pointer;font-weight:700}
 .fb details p{margin:4px 0;line-height:1.55}
-.closing{background:var(--ol);color:var(--iv);border-radius:12px;padding:12px;font-weight:700;line-height:1.55;margin:14px 0 6px}
+.closing{background:#e8f1f8;color:#23324a;border-radius:18px;padding:12px;font-weight:700;line-height:1.55;margin:14px 0 6px}
 .small{font-size:11.5px;color:#666;line-height:1.5}
 #panel>*{flex:none}
-.update{background:#b39c6d;color:#1f2a24;font-weight:800;font-size:16px;text-align:center;border:2.5px solid #1f2a24;border-radius:12px;padding:10px;margin:10px 0 12px}
+.update{background:#7fb3d5;color:#1f2a24;font-weight:800;font-size:16px;text-align:center;border:2px solid #7fb3d5;border-radius:12px;padding:10px;margin:10px 0 12px}

@@ -4,7 +4,7 @@
 <meta property="og:title" content="내 인생 키워드는 뭘까? | 잡랩(ZOP LAB)"><meta property="og:description" content="질문 6개, 1~2분이면 끝나요. 무료예요."><meta property="og:image" content="https://zoplab.co.kr/img/hero_zopi.webp">
 <link rel="icon" href="/favicon.ico">
 <style>
-:root{--ink:#1f2a24;--gd:#b39c6d;--iv:#f3efe6;--mute:#6d726c;--txt:#3b433e;--soft:#d9d5ca;--sans:'Pretendard','Noto Sans KR','Noto Sans CJK KR',sans-serif;--ser:'Noto Serif KR','Noto Serif CJK KR',serif}
+:root{--ink:#1f2a24;--gd:#7fb3d5;--iv:#f3efe6;--mute:#6d726c;--txt:#3b433e;--soft:#d9d5ca;--sans:'Pretendard','Noto Sans KR','Noto Sans CJK KR',sans-serif;--ser:'Noto Serif KR','Noto Serif CJK KR',serif}
 *{box-sizing:border-box}body{margin:0;background:var(--iv);color:var(--txt);font-family:var(--sans);min-height:100vh}
 main{max-width:440px;margin:0 auto;padding:28px 20px 40px}
 .top{font-size:13px;color:var(--mute);letter-spacing:.08em}.top a{color:inherit;text-decoration:none}
@@ -12,7 +12,7 @@ h1{font-family:var(--ser);color:var(--ink);font-size:28px;line-height:1.35;margi
 .zopi{display:block;width:150px;height:150px;object-fit:cover;border-radius:50%;margin:18px auto;border:3px solid #fff;box-shadow:0 4px 16px rgba(0,0,0,.08)}
 .bub{background:#fff;border-radius:16px;padding:14px 16px;line-height:1.6;font-size:15px;position:relative}
 .bub b{color:var(--ink)}
-.btn{display:block;width:100%;border:0;border-radius:14px;padding:16px;font:600 16px var(--sans);background:var(--ink);color:#fff;margin-top:18px;cursor:pointer}
+.btn{display:block;width:100%;border:0;border-radius:14px;padding:16px;font:600 16px var(--sans);background:#f07c3a;color:#23324a;margin-top:18px;cursor:pointer}
 .opt{display:block;width:100%;text-align:left;border:1.5px solid var(--soft);background:#fff;border-radius:14px;padding:15px 16px;font:15px var(--sans);color:var(--txt);margin-top:10px;cursor:pointer}
 .opt:active{border-color:var(--gd)}
 .bar{height:6px;background:var(--soft);border-radius:3px;overflow:hidden;margin:16px 0}.bar i{display:block;height:100%;background:var(--gd)}
@@ -83,4 +83,4 @@ function draw(){const q=Q[i];$('pg').style.width=(i/Q.length*100)+'%';$('no').te
 q[1].forEach(o=>{const b=document.createElement('button');b.className='opt';b.textContent=o[0];b.onclick=()=>{s[o[1]]=(s[o[1]]||0)+1;i++;i<Q.length?draw():done()};$('ops').appendChild(b)})}
 function done(){const m=Math.max(...Object.values(s));const c=Object.keys(s).filter(k=>s[k]===m);const k=c[Math.floor(Math.random()*c.length)];
 curK=k;$('kw').textContent=k;$('sub').textContent=K[k][0];$('say').innerHTML='<b>조피의 한마디</b><br>'+K[k][1];show('res')}
-</script></body></html>
+</script><link rel="stylesheet" href="/assets/dream.css"></body></html>
