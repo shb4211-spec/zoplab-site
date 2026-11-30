@@ -1,7 +1,7 @@
 /* App shell for /app/ only. Does not control the rest of the site. */
 'use strict';
 
-var CACHE = 'zoplab-app-v1';
+var CACHE = 'zoplab-app-v2';
 var SHELL = [
   '/app/',
   '/app/index.html',
@@ -13,7 +13,16 @@ var SHELL = [
   '/app/icons/icon-512.png',
   '/app/icons/icon-maskable-192.png',
   '/app/icons/icon-maskable-512.png',
-  '/app/icons/apple-touch-icon.png'
+  '/app/icons/apple-touch-icon.png',
+  '/app/reader/reader.css',
+  '/app/reader/reader.js',
+  '/app/reader/data/vol1.json',
+  '/app/reader/data/vol2.json',
+  '/app/reader/data/vol3.json',
+  '/app/reader/data/vol4.json',
+  '/app/reader/data/vol5.json',
+  '/app/reader/data/vol6.json',
+  '/app/reader/data/vol7.json'
 ];
 
 self.addEventListener('install', function (event) {

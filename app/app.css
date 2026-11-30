@@ -91,10 +91,12 @@ main {
 #home { display: block; }
 #home:target,
 #books:target,
+#library:target,
 #apply:target,
 #lab:target,
 #about:target { display: block; }
 body:has(#books:target) #home,
+body:has(#library:target) #home,
 body:has(#apply:target) #home,
 body:has(#lab:target) #home,
 body:has(#about:target) #home { display: none; }
@@ -379,6 +381,7 @@ h2 {
   box-shadow: inset 0 -2px 0 var(--gold);
 }
 body:has(#books:target) .tabbar a[href="#home"],
+body:has(#library:target) .tabbar a[href="#home"],
 body:has(#apply:target) .tabbar a[href="#home"],
 body:has(#lab:target) .tabbar a[href="#home"],
 body:has(#about:target) .tabbar a[href="#home"] {
@@ -386,6 +389,7 @@ body:has(#about:target) .tabbar a[href="#home"] {
   box-shadow: none;
 }
 body:has(#books:target) .tabbar a[href="#books"],
+body:has(#library:target) .tabbar a[href="#books"],
 body:has(#apply:target) .tabbar a[href="#apply"],
 body:has(#lab:target) .tabbar a[href="#lab"],
 body:has(#about:target) .tabbar a[href="#about"] {
