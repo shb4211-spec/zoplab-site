@@ -1,7 +1,7 @@
 /* App shell for /app/ only. Does not control the rest of the site. */
 'use strict';
 
-var CACHE = 'zoplab-app-v5';
+var CACHE = 'zoplab-app-v6';
 var SHELL = [
   '/app/',
   '/app/index.html',
