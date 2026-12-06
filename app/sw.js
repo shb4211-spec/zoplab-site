@@ -1,7 +1,7 @@
 /* App shell for /app/ only. Does not control the rest of the site. */
 'use strict';
 
-var CACHE = 'zoplab-app-v6';
+var CACHE = 'zoplab-app-v7';
 var SHELL = [
   '/app/',
   '/app/index.html',
@@ -21,8 +21,7 @@ var SHELL = [
   '/app/reader/data/vol3.json',
   '/app/reader/data/vol4.json',
   '/app/reader/data/vol5.json',
-  '/app/reader/data/vol6.json',
-  '/app/reader/data/vol7.json'
+  '/app/reader/data/vol6.json'
 ];
 
 self.addEventListener('install', function (event) {

@@ -3,7 +3,7 @@
 
   function current() {
     var id = (location.hash || '').replace('#', '');
-    if (id === 'library' || /^read-[1-7]$/.test(id)) return 'books';
+    if (id === 'library' || /^read-[1-6]$/.test(id)) return 'books';
     return tabs.indexOf(id) >= 0 ? id : 'home';
   }
 

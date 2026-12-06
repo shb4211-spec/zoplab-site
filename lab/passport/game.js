@@ -62,6 +62,14 @@
     return o.indexOf(id) !== -1 && o.indexOf(id) < state.step;
   }
 
+  function hasQuiz(c) {
+    return !!(c && c.quiz && c.quiz.length);
+  }
+
+  function hasChoices(c) {
+    return !!(c && c.choices && c.choices.length);
+  }
+
   function stamp(id, lg) {
     var c = D.byId(id);
     var ink = c.ink;
@@ -168,29 +176,35 @@
   function sceneScreen() {
     var c = country();
     if (!c) return state.step >= 7 ? endScreen() : startScreen();
-    var choices = c.choices.map(function (ch, i) {
+    var choices = (c.choices || []).map(function (ch, i) {
       var on = state.chosen === i;
       return '<div class="optwrap"><button type="button" class="choice' + (on ? " on" : "") + '" data-act="choose" data-i="' + i + '"' +
         (state.chosen != null ? " disabled" : "") + ">" + esc(ch.label) + "</button>" +
         (on ? '<p class="next"><span>다음 문장</span>' + esc(ch.next) + "</p>" : "") +
         "</div>";
     }).join("");
-    var next = state.chosen != null
-      ? '<div class="actions"><button type="button" class="btn main" data-act="quiz">이 나라의 퀴즈</button></div>'
-      : '<p class="fine">하나를 고르면, 그 자리에 이어지는 문장이 다음에 나옵니다.</p>';
+    var next;
+    if (hasChoices(c) && state.chosen == null) {
+      next = '<p class="fine">하나를 고르면, 그 자리에 이어지는 문장이 다음에 나옵니다.</p>';
+    } else if (hasQuiz(c)) {
+      next = '<div class="actions"><button type="button" class="btn main" data-act="quiz">이 나라의 퀴즈</button></div>';
+    } else {
+      next = '<div class="actions"><button type="button" class="btn main" data-act="nextq">도장 찍기</button></div>';
+    }
     var quote = c.quote ? '<blockquote class="line">' + esc(c.quote) + "</blockquote>" : "";
+    var lead = c.lead ? '<p class="lead">' + esc(c.lead) + "</p>" : "";
     return shell(
       '<p class="kicker">나라 ' + (state.step + 1) + " / 7 · " + esc(c.vol) + "</p>" +
       "<h1>" + esc(c.place) + "</h1>" +
       '<p class="vol">「' + esc(c.book) + "」" + (c.mark ? " · 도장 " + esc(c.mark) : "") + "</p>" +
-      '<p class="lead">' + esc(c.lead) + "</p>" + quote +
-      '<div class="actions">' + choices + "</div>" + next
+      lead + quote +
+      (choices ? '<div class="actions">' + choices + "</div>" : "") + next
     );
   }
 
   function quizScreen() {
     var c = country();
-    if (!c) return sceneScreen();
+    if (!c || !hasQuiz(c) || !c.quiz[state.quiz]) return sceneScreen();
     var item = c.quiz[state.quiz];
     var order = mix(c.id * 10 + state.quiz, item.choices.length);
     var opts = order.map(function (idx) {
@@ -347,7 +361,9 @@
     if (act === "resume") {
       state.fresh = false;
       if (state.step >= 7) return go("end");
-      return go(state.play || "scene");
+      var play = state.play || "scene";
+      if (play === "quiz" && !hasQuiz(country())) play = "scene";
+      return go(play);
     }
     if (act === "choose") {
       if (state.chosen != null) return;
@@ -355,7 +371,9 @@
       return render();
     }
     if (act === "quiz") {
-      if (state.chosen == null) return;
+      var qc = country();
+      if (!hasQuiz(qc)) return;
+      if (hasChoices(qc) && state.chosen == null) return;
       state.quiz = 0;
       state.locked = false;
       state.wrong = false;
@@ -364,6 +382,7 @@
     if (act === "answer") {
       if (state.locked) return;
       var ctry = country();
+      if (!hasQuiz(ctry) || !ctry.quiz[state.quiz]) return;
       var qz = ctry.quiz[state.quiz];
       if (Number(i) === qz.answer) {
         state.locked = true;
@@ -374,9 +393,10 @@
       return render();
     }
     if (act === "nextq") {
-      if (!state.locked) return;
       var now = country();
-      if (state.quiz + 1 < now.quiz.length) {
+      if (!now) return;
+      if (hasQuiz(now) && !state.locked) return;
+      if (hasQuiz(now) && state.quiz + 1 < now.quiz.length) {
         state.quiz++;
         state.locked = false;
         state.wrong = false;

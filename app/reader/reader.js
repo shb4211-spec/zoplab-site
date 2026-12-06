@@ -340,6 +340,12 @@
   }
 
   function openBook(vol) {
+    vol = Number(vol);
+    if (vol < 1 || vol > 6) {
+      closeReader();
+      if ((location.hash || '') !== '#library') location.replace('#library');
+      return;
+    }
     var already = openVol === vol && paraEls.length > 0;
     var my;
     reader.hidden = false;
@@ -628,9 +634,16 @@
   }
 
   function route() {
-    var match = /^#read-([1-7])$/.exec(location.hash || '');
-    if (match) openBook(Number(match[1]));
-    else closeReader();
+    var hash = location.hash || '';
+    var match = /^#read-([1-7])$/.exec(hash);
+    if (match) {
+      var vol = Number(match[1]);
+      if (vol >= 1 && vol <= 6) openBook(vol);
+      else {
+        closeReader();
+        if (hash !== '#library') location.replace('#library');
+      }
+    } else closeReader();
     paintShelf();
   }
 

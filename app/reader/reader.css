@@ -49,7 +49,7 @@
   text-decoration: none;
   touch-action: manipulation;
 }
-.shelf-card:active { background: #efe6d2; }
+a.shelf-card:active { background: #efe6d2; }
 .shelf-card img {
   display: block;
   width: 100%;
