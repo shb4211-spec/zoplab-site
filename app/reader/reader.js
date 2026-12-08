@@ -248,7 +248,7 @@
     actions.className = 'end-actions';
     books.className = 'end-btn';
     books.href = 'https://zoplab.co.kr/books/';
-    books.textContent = '잡랩북스';
+    books.textContent = '「잡랩」';
     wadiz.className = 'end-btn line';
     wadiz.href = 'https://www.wadiz.io/web/campaign/detail/431394';
     wadiz.target = '_blank';

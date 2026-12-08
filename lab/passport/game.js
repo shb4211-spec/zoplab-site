@@ -270,7 +270,7 @@
       '<p class="fine">잠깐 쉬어도 됩니다. 기록은 이 기기에만 남아 있습니다.</p>' +
       '<div class="links">' +
       '<a class="btn main" href="/app/#books">앱에서 책 살펴보기</a>' +
-      '<a class="btn" href="/books/">잡랩북스에서 책 정보 · 구매 안내</a>' +
+      '<a class="btn" href="/books/">「잡랩」에서 책 정보 · 구매 안내</a>' +
       '<button type="button" class="btn quiet" data-act="passport">여권 다시 보기</button>' +
       "</div></div>"
     );
