@@ -241,7 +241,6 @@
     var note = document.createElement('p');
     var actions = document.createElement('div');
     var books = document.createElement('a');
-    var wadiz = document.createElement('a');
     wrap.className = 'preview-end';
     wrap.id = 'preview-end';
     note.textContent = '미리보기는 여기까지예요';
@@ -249,13 +248,7 @@
     books.className = 'end-btn';
     books.href = 'https://zoplab.co.kr/books/';
     books.textContent = '「잡랩」';
-    wadiz.className = 'end-btn line';
-    wadiz.href = 'https://www.wadiz.io/web/campaign/detail/431394';
-    wadiz.target = '_blank';
-    wadiz.rel = 'noopener';
-    wadiz.textContent = '와디즈에서 보기';
     actions.appendChild(books);
-    actions.appendChild(wadiz);
     wrap.appendChild(note);
     wrap.appendChild(actions);
     article.appendChild(wrap);
